@@ -16,7 +16,7 @@
 
 [龙猫云官网注册入口](https://a.ggddxx.com/?s=totorocloud)
 
-如果访问不了，可以[点击此处](https://ggddxx.com/)查看其他可用机场。
+如果访问不了，可以[点击此处](https://ggddxx.com/)查看其他可用机场。更新日期：2026年12月9日
 
 ---
 
